@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ko-KR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- html -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="image/나이키.png">
+
+    <title>나이키종합실습</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #000;
+            font-family: 'Noto Sans KR';
+        }
+
+        header {
+
+            background-color: #2090c4;
+            width: 100%;
+            display: flow-root;
+
+
+        }
+
+        header>h1>img {
+            height: 60px;
+            float: left;
+            margin-left: 100px;
+
+        }
+
+        nav {
+            margin-right: 100px;
+            font-weight: 600;
+
+        }
+
+        header>nav>ul>li {
+            display: inline-block;
+            float: right;
+            margin: 5px 10px;
+            line-height: 60px;
+        }
+
+        li:hover {
+            color: yellow;
+            cursor: pointer;
+
+        }
+
+        Main {
+            background-color: #000;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        Main>section1>video {
+            height: 450px;
+            margin-bottom: 50px;
+        }
+
+        Main>section1>h2 {
+
+            color: #fff;
+            font-size: 100px;
+            font-family: 'Franklin Gothic Medium';
+            margin-bottom: 50px;
+
+        }
+
+
+        section {
+
+            width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            column-gap: 15px;
+            row-gap: 50px;
+            padding-bottom: 80px;
+
+        }
+
+        section img {
+
+            width: 100%;
+            display: block;
+        }
+
+        section>* {
+            background-color: rgb(250, 249, 249);
+            color: black;
+
+        }
+
+        section h3 {
+
+            font-size: 14px;
+            color: brown;
+            margin: 10px;
+
+        }
+
+        section p {
+            font-size: 13px;
+            color: black;
+            margin: 5px 10px;
+            font-family: 'Franklin Gothic Medium';
+        }
+
+        .p1 {
+            font-size: 15px;
+            font-weight: 800;
+            font-family: 'Franklin Gothic Medium';
+        }
+
+        section h3 {
+            font-weight: 800;
+            color: rgb(224, 23, 23);
+
+        }
+
+        .price {
+            text-decoration: line-through;
+        }
+
+        .sale {
+            color: rgb(233, 36, 29);
+            font-weight: 800;
+            font-size: 13px;
+        }
+
+        .newprice {
+            font-weight: 800;
+        }
+
+        footer {
+            footer {
+                background-color: rgba(34, 34, 34, 0.7);
+                color: #fff;
+                text-align: center;
+                padding: 15px 0;
+                font-size: 14px;
+
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                z-index: 100;
+            }
+
+            footer p {
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>
+            <img src="image/나이키.png" alt="나이키로고">
+        </h1>
+
+        <nav>
+            <ul>
+                <li>Men</li>
+                <li>Women</li>
+                <li>Kids</li>
+                <li>Jordan</li>
+                <li>Sport</li>
+                <li>NikeSKIMS</li>
+                <li>Sale</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section1>
+            <video src="video/nikeAd.mp4" autoplay muted loop></video>
+
+            <h2>
+                JUST DO IT.</h2>
+
+        </section1>
+    </main>
+
+
+    <section>
+        <section2>
+
+            <img src="image/images/nike1.avif" alt="나이키1">
+            <h3>신제품</h3>
+            <p class="p1">에어 조던1 로우SE</p>
+            <p>남성 신발</p>
+            <p>179,000원</p>
+        </section2>
+
+        <section3>
+
+            <img src="image/images/nike2.avif" alt="나이키2">
+            <h3>SNKRS에서 출시 예정</h3>
+            <p class="p1">에어 조던4 레트로</p>
+            <p>남성 신발</p>
+            <p>269,000원</p>
+
+        </section3>
+
+
+        <section4>
+            <img src="image/images/nike3.avif" alt="나이키3">
+            <h3>SNKRS</h3>
+            <p class="p1">에어 조던1 레트로 하이OG 프라이트 클럽</p>
+            <p>남성 신발</p>
+            <p>229,000원</p>
+
+        </section4>
+
+        <section5>
+            <img src="image/images/nike4.avif" alt="나이키4">
+            <h3>베스트셀러</h3>
+            <p class="p1">에어 조던1 로우SE 루나 뉴이어</p>
+            <p>남성 신발</p>
+            <p>149,000원</p>
+        </section5>
+
+        <section6>
+            <img src="image/images/nike5.avif" alt="나이키5">
+
+            <p class="p1">조던 식트티 플러스로우</p>
+            <p>남성 신발</p>
+            <p>209,000원</p>
+        </section6>
+
+        <section7>
+            <img src="image/images/nike6.avif" alt="나이키6">
+
+            <p class="p1">에어 조던 울트라</p>
+            <p>남성 신발</p>
+            <p>169,000원</p>
+        </section7>
+
+        <section8>
+            <img src="image/images/nike7.avif" alt="나이키7">
+
+            <p class="p1">조던 하이드라4 레트로</p>
+            <p>남성 신발</p>
+            <p>79,000원</p>
+        </section8>
+
+        <section9>
+            <img src="image/images/nike8.avif" alt="나이키8">
+
+            <p class="p1">조던 시티</p>
+            <p>남성 신발</p>
+            <p class="price">179,000원</p>
+            <p>
+                <span class="sale">15%할인</span>
+                <span class="newprice">194,000원</span>
+            </p>
+
+
+
+        </section9>
+
+    </section>
+
+
+    <footer>
+        <footer>
+            <p>© Nike, Inc. All rights reserved.</p>
+        </footer>
+    </footer>
+
+
+
+
+
+</body>
+
+</html>
